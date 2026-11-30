@@ -629,6 +629,6 @@ private fun KhushiApp(
                             tint = SoftViolet
                         )
                     }
-                }
+                }}
 
  
